@@ -1,0 +1,13 @@
+node_modules
+.expo
+dist
+web-build
+.git
+*.md
+npm-debug.*
+.DS_Store
+Dockerfile*
+docker-compose*
+.dockerignore
+.env
+auth-proxy/node_modules

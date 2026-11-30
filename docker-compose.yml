@@ -1,0 +1,23 @@
+services:
+  web:
+    build: .
+    ports:
+      - "19006:8081"
+    environment:
+      EXPO_NO_TELEMETRY: "1"
+      CI: "1"
+      EXPO_PUBLIC_STRAVA_CLIENT_ID: ${EXPO_PUBLIC_STRAVA_CLIENT_ID:-}
+      # 브라우저/앱에서 호출하므로 호스트에 공개된 주소 사용
+      EXPO_PUBLIC_STRAVA_AUTH_PROXY_URL: ${EXPO_PUBLIC_STRAVA_AUTH_PROXY_URL:-http://localhost:8787}
+    depends_on:
+      - strava-auth
+    stdin_open: true
+    tty: true
+
+  strava-auth:
+    build: ./auth-proxy
+    ports:
+      - "8787:8787"
+    environment:
+      STRAVA_CLIENT_SECRET: ${STRAVA_CLIENT_SECRET:-}
+      PORT: "8787"
