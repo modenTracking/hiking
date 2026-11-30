@@ -89,7 +89,7 @@ export async function exportStoryMp4(
   const buffer = target.buffer;
   const blob = new Blob([buffer], { type: "video/mp4" });
   const safe =
-    story.name.replace(/[^\w\-]+/g, "_").slice(0, 40) || "modu-hiking";
+    story.name.replace(/[^\w\-]+/g, "_").slice(0, 40) || "hiking";
   return {
     blob,
     fileName: `${safe}.mp4`,

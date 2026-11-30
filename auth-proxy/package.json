@@ -1,5 +1,5 @@
 {
-  "name": "modu-hiking-strava-auth-proxy",
+  "name": "hiking-strava-auth-proxy",
   "version": "1.0.0",
   "private": true,
   "main": "server.js",

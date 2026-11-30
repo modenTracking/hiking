@@ -5,7 +5,7 @@ export const BRAND = {
   nameEn: "Modu Hiking",
   tagline:
     "나만의 코스를 남기고, 릴스·쇼츠로 유튜브·인스타·틱톡·치지직에 바로 공유하세요.",
-  fileSlug: "modu-hiking",
+  fileSlug: "hiking",
   shareHint:
     "9:16 MP4로 내보내 인스타 릴스, 유튜브 쇼츠, 틱톡, 치지직 클립에 올려 보세요.",
 } as const;

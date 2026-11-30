@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "모두의 하이킹",
-    "slug": "modu-hiking",
+    "slug": "hiking",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

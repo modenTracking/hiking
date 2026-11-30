@@ -156,7 +156,7 @@ async function run(){
     for (let i=0;i<bytes.length;i+=chunk){
       binary += String.fromCharCode(...bytes.subarray(i, i+chunk));
     }
-    post({ type: 'done', base64: btoa(binary), fileName: 'modu-hiking.mp4' });
+    post({ type: 'done', base64: btoa(binary), fileName: 'hiking.mp4' });
   } catch (e) {
     post({ type: 'error', message: String(e && e.message ? e.message : e) });
   }
